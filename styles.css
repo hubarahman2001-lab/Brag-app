@@ -171,3 +171,6 @@ textarea::placeholder,input::placeholder{color:var(--faint)}
 @media(min-width:460px){body{padding-bottom:40px}.fab{right:calc(50% - 230px + 20px)}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* no visible scroll bars (scrolling still works) */
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
